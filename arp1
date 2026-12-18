@@ -3,4 +3,5 @@ int main()
 {
 printf("HAR HAR MAHADEVA");
 printf("shiva")''
+printf("mahadeva")
 }
